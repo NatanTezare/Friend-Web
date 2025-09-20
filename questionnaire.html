@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Questionnaire - FriendConnect</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">FriendConnect</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="logout.html">Logout</a>
+    </nav>
+  </header>
+
+  <div class="form-container">
+    <h2>Tell Us About Yourself</h2>
+    <form id="questionnaire-form" onsubmit="submitQuestionnaire(event)">
+      <label>First Name:
+        <input type="text" name="first_name" required />
+      </label>
+
+      <label>Last Name:
+        <input type="text" name="last_name" required />
+      </label>
+
+      <label>Email:
+        <input type="email" name="email" required />
+      </label>
+
+      <label>Age:
+        <select name="age" required>
+          <option value="" disabled selected>Select your age range</option>
+          <option value="20-25">20-25</option>
+          <option value="26-35">26-35</option>
+          <option value="36-45">36-45</option>
+          <option value="46-60">46-60</option>
+        </select>
+      </label>
+
+      <label>Gender:
+        <select name="gender" required>
+          <option value="" disabled selected>Select your gender</option>
+          <option value="Female">Female</option>
+          <option value="Male">Male</option>
+        </select>
+      </label>
+
+      <h3>How would you describe your social energy?</h3>
+      <label><input type="radio" name="social_energy" value="Quiet and observant" required /> Quiet and observant</label>
+      <label><input type="radio" name="social_energy" value="A bit shy but I warm up after a while" /> A bit shy but I warm up after a while</label>
+      <label><input type="radio" name="social_energy" value="I'm the life of the party!" /> I'm the life of the party!</label>
+      <label><input type="radio" name="social_energy" value="Outgoing and lively" /> Outgoing and lively</label>
+
+      <h3>How do you prefer spending your free time? (Select all that apply)</h3>
+      <label><input type="checkbox" name="free_time" value="Reading" /> Reading</label>
+      <label><input type="checkbox" name="free_time" value="Exploring outdoors" /> Exploring outdoors</label>
+      <label><input type="checkbox" name="free_time" value="Socializing in bars and restaurants" /> Socializing in bars and restaurants</label>
+      <label><input type="checkbox" name="free_time" value="Watching movies/Tv" /> Watching movies/Tv</label>
+      <label><input type="checkbox" name="free_time" value="Trying new activities" /> Trying new activities</label>
+      <label><input type="checkbox" name="free_time" value="Appreciating or participating in art" /> Art</label>
+      <label><input type="checkbox" name="free_time" value="Exercising" /> Exercising</label>
+      <label><input type="checkbox" name="free_time" value="Partying" /> Partying</label>
+      <label><input type="checkbox" name="free_time" value="Travelling" /> Travelling</label>
+
+      <h3>Are you more of a:</h3>
+      <label><input type="radio" name="lifestyle" value="Morning person" required /> Morning person</label>
+      <label><input type="radio" name="lifestyle" value="Night owl" /> Night owl</label>
+
+      <h3>What type of people are you hoping to meet in this event?</h3>
+      <select name="preferred_people" required>
+        <option value="" disabled selected>Select an option</option>
+        <option value="Food lovers">Food lovers</option>
+        <option value="Creative professionals">Creative professionals</option>
+        <option value="Adventurous Travellers">Adventurous Travellers</option>
+        <option value="People with a good sense of humor">People with a good sense of humor</option>
+        <option value="Chill and Mellow">Chill and Mellow</option>
+        <option value="Active and athletic">Active and athletic</option>
+      </select>
+
+      <label>If you could have any job or profession, it would be:
+        <input type="text" name="dream_job" required />
+      </label>
+
+      <label>What's your primary occupation?
+        <input type="text" name="occupation" required />
+      </label>
+
+      <button type="submit" class="btn-primary">Submit</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
